@@ -1,0 +1,7 @@
+cg.bouncysquare.app-pngs-0 E:\Downloads\Lab2BouncySquare\app\build\generated\res\pngs\debug
+cg.bouncysquare.app-resValues-1 E:\Downloads\Lab2BouncySquare\app\build\generated\res\resValues\debug
+cg.bouncysquare.app-packageDebugResources-2 E:\Downloads\Lab2BouncySquare\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+cg.bouncysquare.app-packageDebugResources-3 E:\Downloads\Lab2BouncySquare\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+cg.bouncysquare.app-debug-4 E:\Downloads\Lab2BouncySquare\app\build\intermediates\merged_res\debug\mergeDebugResources
+cg.bouncysquare.app-debug-5 E:\Downloads\Lab2BouncySquare\app\src\debug\res
+cg.bouncysquare.app-main-6 E:\Downloads\Lab2BouncySquare\app\src\main\res
